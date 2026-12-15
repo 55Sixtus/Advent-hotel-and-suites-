@@ -35,21 +35,13 @@ export default function Navbar({ currentPage, setCurrentPage, onOpenBooking }: N
           onClick={() => handleNavClick('home')}
           className="flex items-center gap-3 text-left focus:outline-none group shrink-0"
         >
-          <div className="w-12 h-12 rounded-xl bg-white p-1.5 flex items-center justify-center overflow-hidden border border-[#D4AF37] shadow-lg">
+          <div className="h-14 py-1.5 px-3.5 bg-white rounded-xl flex items-center justify-center border border-[#D4AF37]/70 shadow-md group-hover:border-[#D4AF37] transition-all">
             <img 
               src="/assets/aistudio/Advent_Luxury_Hotel___Suites_Logo_6fbcb39e.png" 
               alt="Advent Luxury Hotel & Suites Logo" 
-              className="w-full h-full object-contain"
+              className="h-11 w-auto max-w-[170px] sm:max-w-[200px] object-contain"
               referrerPolicy="no-referrer"
             />
-          </div>
-          <div>
-            <span className="block font-serif font-bold text-lg tracking-tight text-white group-hover:text-[#D4AF37] transition-colors leading-tight">
-              ADVENT
-            </span>
-            <span className="block text-[10px] uppercase tracking-widest text-[#D4AF37] font-sans font-medium">
-              Luxury Hotel & Suites
-            </span>
           </div>
         </button>
 

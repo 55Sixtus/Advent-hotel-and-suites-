@@ -49,8 +49,8 @@ export default function GalleryPage({ onOpenLightbox }: GalleryPageProps) {
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-5 py-2.5 rounded-xl text-xs font-semibold uppercase tracking-wider transition-colors ${
                   selectedCategory === cat
-                    ? 'bg-[#0B132B] text-[#D4AF37] shadow-md'
-                    : 'bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900'
+                    ? 'bg-[#0B132B] text-[#D4AF37] shadow-md border border-[#D4AF37]/40'
+                    : 'bg-[#F5EFEB] text-slate-700 hover:bg-[#EADBCA] hover:text-[#0B132B]'
                 }`}
               >
                 {cat}
@@ -64,7 +64,7 @@ export default function GalleryPage({ onOpenLightbox }: GalleryPageProps) {
               <div
                 key={item.id}
                 onClick={() => onOpenLightbox(item)}
-                className="relative group rounded-2xl overflow-hidden shadow-md cursor-pointer h-80 bg-slate-100 border border-slate-200"
+                className="relative group rounded-2xl overflow-hidden shadow-md cursor-pointer h-80 bg-[#FAF7F2] border border-[#EADBCA]"
               >
                 <img
                   src={item.image}

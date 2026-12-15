@@ -97,7 +97,7 @@ export default function ContactPage() {
                 </div>
 
                 {/* Exact Schedule Card matching verified business hours */}
-                <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                <div className="bg-[#FAF7F2] p-6 rounded-2xl border border-[#EADBCA] shadow-sm space-y-4">
                   <div className="flex items-center gap-3">
                     <div className="w-10 h-10 rounded-xl bg-[#0B132B] text-[#D4AF37] flex items-center justify-center shrink-0">
                       <Clock className="w-5 h-5" />
@@ -111,7 +111,7 @@ export default function ContactPage() {
                     </div>
                   </div>
 
-                  <div className="divide-y divide-slate-200 text-sm">
+                  <div className="divide-y divide-[#EADBCA] text-sm">
                     {WEEKLY_SCHEDULE.map((item) => (
                       <div key={item.day} className="py-2.5 flex items-center justify-between">
                         <span className="font-medium text-slate-800">{item.day}</span>
@@ -127,7 +127,7 @@ export default function ContactPage() {
             </div>
 
             {/* Right: Contact Form */}
-            <div className="bg-slate-50 p-8 sm:p-10 rounded-3xl border border-slate-200 shadow-xl">
+            <div className="bg-[#FAF7F2] p-8 sm:p-10 rounded-3xl border border-[#EADBCA] shadow-xl">
               {!submitted ? (
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>

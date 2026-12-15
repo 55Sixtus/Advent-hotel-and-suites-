@@ -113,7 +113,7 @@ export default function BookingModal({ isOpen, onClose, defaultAccommodation = "
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder="Enter your full name"
-                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#0B132B]"
+                    className="w-full pl-10 pr-4 py-2.5 bg-[#FAF7F2] border border-[#EADBCA] rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#D4AF37]"
                   />
                 </div>
               </div>
@@ -130,7 +130,7 @@ export default function BookingModal({ isOpen, onClose, defaultAccommodation = "
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="+234 ..."
-                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#0B132B]"
+                    className="w-full pl-10 pr-4 py-2.5 bg-[#FAF7F2] border border-[#EADBCA] rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#D4AF37]"
                   />
                 </div>
               </div>
@@ -145,7 +145,7 @@ export default function BookingModal({ isOpen, onClose, defaultAccommodation = "
                     <select
                       value={accommodation}
                       onChange={(e) => setAccommodation(e.target.value)}
-                      className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#0B132B]"
+                      className="w-full pl-10 pr-4 py-2.5 bg-[#FAF7F2] border border-[#EADBCA] rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#D4AF37]"
                     >
                       <option value="Hotel Room">Luxury Hotel Room</option>
                       <option value="Luxury Apartment">Luxury Apartment</option>
@@ -160,7 +160,7 @@ export default function BookingModal({ isOpen, onClose, defaultAccommodation = "
                   <select
                     value={guests}
                     onChange={(e) => setGuests(e.target.value)}
-                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#0B132B]"
+                    className="w-full px-4 py-2.5 bg-[#FAF7F2] border border-[#EADBCA] rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#D4AF37]"
                   >
                     <option value="1 Guest">1 Guest</option>
                     <option value="2 Guests">2 Guests</option>
@@ -182,7 +182,7 @@ export default function BookingModal({ isOpen, onClose, defaultAccommodation = "
                       required
                       value={checkIn}
                       onChange={(e) => setCheckIn(e.target.value)}
-                      className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#0B132B]"
+                      className="w-full pl-10 pr-4 py-2.5 bg-[#FAF7F2] border border-[#EADBCA] rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#D4AF37]"
                     />
                   </div>
                 </div>
@@ -198,7 +198,7 @@ export default function BookingModal({ isOpen, onClose, defaultAccommodation = "
                       required
                       value={checkOut}
                       onChange={(e) => setCheckOut(e.target.value)}
-                      className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#0B132B]"
+                      className="w-full pl-10 pr-4 py-2.5 bg-[#FAF7F2] border border-[#EADBCA] rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#D4AF37]"
                     />
                   </div>
                 </div>
@@ -215,7 +215,7 @@ export default function BookingModal({ isOpen, onClose, defaultAccommodation = "
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     placeholder="Any specific requests or questions..."
-                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#0B132B]"
+                    className="w-full pl-10 pr-4 py-2.5 bg-[#FAF7F2] border border-[#EADBCA] rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#D4AF37]"
                   ></textarea>
                 </div>
               </div>
@@ -244,7 +244,7 @@ export default function BookingModal({ isOpen, onClose, defaultAccommodation = "
                 Your booking enquiry message has been formatted successfully for Advent Luxury Hotel & Suites. Click below to open WhatsApp and send it directly to management.
               </p>
 
-              <div className="bg-slate-50 p-4 rounded-xl text-left text-xs font-mono text-slate-700 border border-slate-200 max-h-40 overflow-y-auto">
+              <div className="bg-[#FAF7F2] p-4 rounded-xl text-left text-xs font-mono text-slate-700 border border-[#EADBCA] max-h-40 overflow-y-auto">
                 {decodeURIComponent(whatsappGeneratedUrl.split('?text=')[1] || '')}
               </div>
 

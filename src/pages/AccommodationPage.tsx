@@ -35,7 +35,7 @@ export default function AccommodationPage({ onOpenBooking }: AccommodationPagePr
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
           
           {/* Option 1: Luxury Hotel Rooms */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center bg-slate-50 rounded-3xl p-8 sm:p-12 border border-slate-200">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center bg-[#FAF7F2] rounded-3xl p-8 sm:p-12 border border-[#EADBCA] shadow-sm">
             <div className="relative rounded-2xl overflow-hidden shadow-xl h-80">
               <img
                 src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1000&q=80"
@@ -87,7 +87,7 @@ export default function AccommodationPage({ onOpenBooking }: AccommodationPagePr
           </div>
 
           {/* Option 2: Luxury Apartments */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center bg-slate-50 rounded-3xl p-8 sm:p-12 border border-slate-200">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center bg-[#FAF7F2] rounded-3xl p-8 sm:p-12 border border-[#EADBCA] shadow-sm">
             <div className="space-y-6 order-2 lg:order-1">
               <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">Extended Stays & Families</span>
               <h2 className="text-3xl font-serif font-bold text-[#0B132B]">Luxury Apartments</h2>

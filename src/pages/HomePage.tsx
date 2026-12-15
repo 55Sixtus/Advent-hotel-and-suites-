@@ -31,7 +31,7 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
       <Hero onOpenBooking={() => onOpenBooking()} />
 
       {/* B. WELCOME SECTION */}
-      <section className="py-24 bg-slate-50">
+      <section className="py-24 bg-[#FAF7F2] border-t border-[#EADBCA]/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             
@@ -42,10 +42,10 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
               <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#0B132B] leading-tight">
                 A Refined Sanctuary of Comfort and Distinction in Lagos
               </h2>
-              <p className="text-slate-600 leading-relaxed text-base">
+              <p className="text-slate-700 leading-relaxed text-base">
                 Discover a welcoming hospitality destination designed to bring comfort, relaxation and convenience together. From luxury accommodation to dining, entertainment and private relaxation spaces, Advent Luxury Hotel & Suites offers a range of facilities for different occasions.
               </p>
-              <p className="text-slate-600 leading-relaxed text-base">
+              <p className="text-slate-700 leading-relaxed text-base">
                 Conveniently situated at 21, Ekoro Road, Abule Egba, Lagos, we provide 24-hour dedicated service, ensuring every guest enjoys a seamless and memorable stay.
               </p>
 
@@ -164,7 +164,7 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
       </section>
 
       {/* D. ACCOMMODATION SHOWCASE */}
-      <section className="py-24 bg-slate-50 border-t border-slate-200">
+      <section className="py-24 bg-[#FAF7F2] border-t border-[#EADBCA]/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">Rest & Relaxation</span>
@@ -328,7 +328,7 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
       </section>
 
       {/* G. GALLERY PREVIEW */}
-      <section className="py-24 bg-slate-50 border-t border-slate-200">
+      <section className="py-24 bg-[#FAF7F2] border-t border-[#EADBCA]/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">Visual Journey</span>

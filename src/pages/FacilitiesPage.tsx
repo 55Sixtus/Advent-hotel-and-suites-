@@ -52,7 +52,7 @@ export default function FacilitiesPage({ onOpenBooking }: FacilitiesPageProps) {
             {FACILITIES.map((fac) => (
               <div
                 key={fac.id}
-                className="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col group"
+                className="bg-white rounded-2xl overflow-hidden border border-[#EADBCA] shadow-md hover:shadow-xl hover:border-[#D4AF37]/60 transition-all duration-300 flex flex-col group"
               >
                 <div className="relative h-64 overflow-hidden">
                   <img

@@ -17,23 +17,13 @@ export default function Footer({ setCurrentPage, onOpenBooking }: FooterProps) {
           
           {/* Col 1: Brand Info */}
           <div className="space-y-4">
-            <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-xl bg-white p-1.5 flex items-center justify-center overflow-hidden border border-[#D4AF37] shadow-lg">
-                <img 
-                  src="/assets/aistudio/Advent_Luxury_Hotel___Suites_Logo_6fbcb39e.png" 
-                  alt="Advent Luxury Hotel & Suites Logo" 
-                  className="w-full h-full object-contain"
-                  referrerPolicy="no-referrer"
-                />
-              </div>
-              <div>
-                <span className="block font-serif font-bold text-lg tracking-tight text-white leading-tight">
-                  ADVENT
-                </span>
-                <span className="block text-[10px] uppercase tracking-widest text-[#D4AF37] font-sans font-medium">
-                  Luxury Hotel & Suites
-                </span>
-              </div>
+            <div className="inline-block p-3 bg-white rounded-2xl border border-[#D4AF37]/70 shadow-lg">
+              <img 
+                src="/assets/aistudio/Advent_Luxury_Hotel___Suites_Logo_6fbcb39e.png" 
+                alt="Advent Luxury Hotel & Suites Logo" 
+                className="h-14 w-auto max-w-[210px] object-contain"
+                referrerPolicy="no-referrer"
+              />
             </div>
             <p className="text-sm text-slate-400 leading-relaxed">
               Experience comfort and discover luxury at Advent Luxury Hotel & Suites. Your premier hospitality destination in Abule Egba, Lagos.
