@@ -140,7 +140,7 @@ export default function Footer({ setCurrentPage, onOpenBooking }: FooterProps) {
         <div className="mt-8 flex flex-col md:flex-row items-center justify-between text-xs text-slate-400 gap-4">
           <p>© {currentYear} Advent Luxury Hotel & Suites. All rights reserved.</p>
           <p className="text-slate-400 tracking-wide">
-            Website by Sixtus Builds
+            Website by <a href="tel:08120678052" className="text-slate-300 hover:text-[#D4AF37] transition-colors font-medium">Sixtus Tech | 08120678052</a>
           </p>
         </div>
       </div>
