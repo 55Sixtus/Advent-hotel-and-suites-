@@ -1,0 +1,6 @@
+{
+  "name": "Advent Luxury Hotel & Suites",
+  "description": "Official website for Advent Luxury Hotel & Suites, located at 21, Ekoro Road, Abule Egba, Lagos, Nigeria. Luxury hotel rooms, apartments, dining, lounge, conference hall, and swimming pool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
