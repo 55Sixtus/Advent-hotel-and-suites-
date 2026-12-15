@@ -12,14 +12,14 @@ export default function AboutPage({ onOpenBooking }: AboutPageProps) {
       
       {/* Header Banner */}
       <section className="bg-[#0B132B] text-white py-20 text-center relative overflow-hidden">
-        <div className="absolute inset-0 z-0 opacity-35">
+        <div className="absolute inset-0 z-0 opacity-40">
           <img
-            src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=2000&q=80"
-            alt="About Advent Hotel"
-            className="w-full h-full object-cover"
+            src="/assets/aistudio/IMG_20261215_201404_705_f933537c.jpg"
+            alt="Advent Luxury Hotel Night View"
+            className="w-full h-full object-cover object-center"
             referrerPolicy="no-referrer"
           />
-          <div className="absolute inset-0 bg-[#0B132B]/80"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0B132B]/90 via-[#0B132B]/85 to-[#0B132B]"></div>
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <span className="text-xs uppercase tracking-widest text-[#D4AF37] font-semibold">About Our Brand</span>
@@ -64,13 +64,18 @@ export default function AboutPage({ onOpenBooking }: AboutPageProps) {
             </div>
 
             <div className="relative">
-              <div className="rounded-2xl overflow-hidden shadow-2xl border-4 border-slate-100">
+              <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-white group relative">
                 <img
-                  src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1000&q=80"
-                  alt="Advent Hotel Room Interior"
-                  className="w-full h-[450px] object-cover"
+                  src="/assets/aistudio/IMG-20261215-WA0039_22cfc710.jpg"
+                  alt="Advent Hotel Front Exterior"
+                  className="w-full h-[460px] object-cover group-hover:scale-105 transition-transform duration-700"
                   referrerPolicy="no-referrer"
                 />
+                <div className="absolute top-4 left-4">
+                  <span className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#0B132B]/85 text-[#D4AF37] border border-[#D4AF37]/50 text-xs font-bold uppercase tracking-wider backdrop-blur-md shadow-md">
+                    Actual Front View
+                  </span>
+                </div>
               </div>
             </div>
 

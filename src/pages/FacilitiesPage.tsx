@@ -27,14 +27,14 @@ export default function FacilitiesPage({ onOpenBooking }: FacilitiesPageProps) {
       
       {/* Header Banner */}
       <section className="bg-[#0B132B] text-white py-20 text-center relative overflow-hidden">
-        <div className="absolute inset-0 z-0 opacity-35">
+        <div className="absolute inset-0 z-0 opacity-40">
           <img
-            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=80"
+            src="/assets/aistudio/IMG_20261215_201404_705_f933537c.jpg"
             alt="Facilities"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-center"
             referrerPolicy="no-referrer"
           />
-          <div className="absolute inset-0 bg-[#0B132B]/80"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0B132B]/90 via-[#0B132B]/85 to-[#0B132B]"></div>
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <span className="text-xs uppercase tracking-widest text-[#D4AF37] font-semibold">World-Class Amenities</span>
@@ -64,8 +64,16 @@ export default function FacilitiesPage({ onOpenBooking }: FacilitiesPageProps) {
                   <div className="absolute top-4 left-4 bg-[#0B132B]/95 backdrop-blur-md p-3 rounded-xl text-white shadow-lg">
                     {getFacilityIcon(fac.icon)}
                   </div>
-                  <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-slate-800">
-                    {fac.category}
+                  
+                  <div className="absolute top-4 right-4 flex items-center gap-2">
+                    {'isReal' in fac && fac.isReal && (
+                      <span className="bg-[#0B132B]/85 text-[#D4AF37] border border-[#D4AF37]/50 backdrop-blur-md px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider shadow-md">
+                        Actual Photo
+                      </span>
+                    )}
+                    <span className="bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-slate-800">
+                      {fac.category}
+                    </span>
                   </div>
                 </div>
 

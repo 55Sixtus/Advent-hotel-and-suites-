@@ -12,6 +12,8 @@ import FacilitiesPage from './pages/FacilitiesPage';
 import GalleryPage from './pages/GalleryPage';
 import ContactPage from './pages/ContactPage';
 
+import { GALLERY_ITEMS } from './data/hotelData';
+
 export default function App() {
   const [currentPage, setCurrentPage] = useState('home');
   const [bookingModalOpen, setBookingModalOpen] = useState(false);
@@ -28,8 +30,21 @@ export default function App() {
   };
 
   const handleNextLightbox = () => {
-    // simple navigation for gallery items
-    // can import GALLERY_ITEMS if needed or handle index
+    if (!lightboxItem) return;
+    const currentIndex = GALLERY_ITEMS.findIndex(g => g.id === lightboxItem.id);
+    if (currentIndex !== -1) {
+      const nextIndex = (currentIndex + 1) % GALLERY_ITEMS.length;
+      setLightboxItem(GALLERY_ITEMS[nextIndex]);
+    }
+  };
+
+  const handlePrevLightbox = () => {
+    if (!lightboxItem) return;
+    const currentIndex = GALLERY_ITEMS.findIndex(g => g.id === lightboxItem.id);
+    if (currentIndex !== -1) {
+      const prevIndex = (currentIndex - 1 + GALLERY_ITEMS.length) % GALLERY_ITEMS.length;
+      setLightboxItem(GALLERY_ITEMS[prevIndex]);
+    }
   };
 
   return (
@@ -96,8 +111,8 @@ export default function App() {
       <LightboxModal
         item={lightboxItem}
         onClose={() => setLightboxItem(null)}
-        onNext={() => {}}
-        onPrev={() => {}}
+        onNext={handleNextLightbox}
+        onPrev={handlePrevLightbox}
       />
 
     </div>

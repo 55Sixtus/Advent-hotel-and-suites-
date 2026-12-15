@@ -27,14 +27,14 @@ export default function ContactPage() {
       
       {/* Header Banner */}
       <section className="bg-[#0B132B] text-white py-20 text-center relative overflow-hidden">
-        <div className="absolute inset-0 z-0 opacity-35">
+        <div className="absolute inset-0 z-0 opacity-40">
           <img
-            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=80"
-            alt="Contact"
-            className="w-full h-full object-cover"
+            src="/assets/aistudio/IMG_20261215_201404_705_f933537c.jpg"
+            alt="Advent Luxury Hotel Contact & Location"
+            className="w-full h-full object-cover object-center"
             referrerPolicy="no-referrer"
           />
-          <div className="absolute inset-0 bg-[#0B132B]/80"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0B132B]/90 via-[#0B132B]/85 to-[#0B132B]"></div>
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <span className="text-xs uppercase tracking-widest text-[#D4AF37] font-semibold">Get in Touch</span>

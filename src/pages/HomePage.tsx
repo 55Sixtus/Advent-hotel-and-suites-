@@ -28,7 +28,7 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
     <div className="bg-white text-slate-900">
       
       {/* A. ANIMATED HERO CAROUSEL */}
-      <Hero onOpenBooking={() => onOpenBooking()} />
+      <Hero onOpenBooking={() => onOpenBooking()} onOpenLightbox={onOpenLightbox} />
 
       {/* B. WELCOME SECTION */}
       <section className="py-24 bg-[#FAF7F2] border-t border-[#EADBCA]/60">
@@ -80,15 +80,20 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
             </div>
 
             <div className="relative">
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80"
-                  alt="Advent Hotel Exterior"
-                  className="w-full h-[450px] object-cover"
+                  src="/assets/aistudio/IMG-20261215-WA0039_22cfc710.jpg"
+                  alt="Advent Luxury Hotel & Suites Daytime Exterior View"
+                  className="w-full h-[460px] object-cover object-center group-hover:scale-105 transition-transform duration-700"
                   referrerPolicy="no-referrer"
                 />
+                <div className="absolute top-4 left-4">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#0B132B]/85 text-[#D4AF37] border border-[#D4AF37]/50 text-xs font-bold uppercase tracking-wider backdrop-blur-md shadow-md">
+                    Actual Front View
+                  </span>
+                </div>
               </div>
-              <div className="absolute -bottom-6 -left-6 bg-[#0B132B] text-white p-6 rounded-xl shadow-xl hidden sm:block max-w-xs border border-white/10">
+              <div className="absolute -bottom-6 -left-6 bg-[#0B132B] text-white p-6 rounded-2xl shadow-xl hidden sm:block max-w-xs border border-[#D4AF37]/30">
                 <span className="block text-[#D4AF37] text-xs uppercase tracking-widest font-semibold mb-1">Prime Location</span>
                 <p className="text-xs text-slate-300">21, Ekoro Road, Abule Egba, Lagos, Nigeria.</p>
               </div>
@@ -179,14 +184,19 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             
             {/* Room Option 1 */}
-            <div className="bg-white rounded-2xl overflow-hidden shadow-lg border border-slate-200 flex flex-col">
+            <div className="bg-white rounded-2xl overflow-hidden shadow-lg border border-slate-200 flex flex-col group">
               <div className="relative h-72 overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1000&q=80"
-                  alt="Luxury Hotel Room"
-                  className="w-full h-full object-cover"
+                  src="/assets/aistudio/IMG-20261215-WA0038_503c5fb4.jpg"
+                  alt="Actual Advent Luxury Hotel Room"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   referrerPolicy="no-referrer"
                 />
+                <div className="absolute top-4 left-4">
+                  <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#0B132B]/85 text-[#D4AF37] border border-[#D4AF37]/50 text-xs font-bold uppercase tracking-wider backdrop-blur-md shadow-md">
+                    Actual Guest Room
+                  </span>
+                </div>
                 <div className="absolute top-4 right-4 bg-[#0B132B] text-white px-4 py-1.5 rounded-full text-xs font-medium tracking-wide">
                   Hotel Room
                 </div>
@@ -345,7 +355,7 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
               <div
                 key={item.id}
                 onClick={() => onOpenLightbox(item)}
-                className="relative group rounded-xl overflow-hidden shadow-md cursor-pointer h-72 bg-slate-200"
+                className="relative group rounded-2xl overflow-hidden shadow-md cursor-pointer h-72 bg-slate-900 border border-[#EADBCA]/60"
               >
                 <img
                   src={item.image}
@@ -353,7 +363,16 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   referrerPolicy="no-referrer"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+
+                {'isReal' in item && item.isReal && (
+                  <div className="absolute top-3 left-3 z-10">
+                    <span className="inline-flex items-center px-2.5 py-1 rounded-full bg-[#0B132B]/85 text-[#D4AF37] border border-[#D4AF37]/50 text-[10px] font-bold uppercase tracking-wider backdrop-blur-md shadow-md">
+                      Actual Photo
+                    </span>
+                  </div>
+                )}
+
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
                   <span className="text-xs uppercase tracking-widest text-[#D4AF37] font-semibold">{item.category}</span>
                   <h3 className="text-lg font-serif font-bold text-white">{item.title}</h3>
                 </div>

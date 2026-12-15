@@ -27,8 +27,9 @@ export const FACILITIES = [
     title: "Luxury Hotel Rooms",
     description: "Immaculately styled rooms featuring plush bedding, modern climate control, private luxury bathrooms, and sophisticated contemporary decor designed for complete relaxation.",
     icon: "Bed",
-    image: "https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1200&q=80",
-    category: "Accommodation"
+    image: "/assets/aistudio/IMG-20261215-WA0038_503c5fb4.jpg",
+    category: "Accommodation",
+    isReal: true
   },
   {
     id: "luxury-apartments",
@@ -80,76 +81,104 @@ export const FACILITIES = [
   },
   {
     id: "club",
-    title: "Exclusive Club",
-    description: "A vibrant nighttime entertainment lounge featuring immersive lighting, curated music, and high-energy ambiance for an unforgettable night out.",
+    title: "Exclusive Club & Nightlife",
+    description: "A vibrant nighttime entertainment lounge featuring ambient lighting, curated music, and high-energy atmosphere for an unforgettable night out.",
     icon: "Music",
-    image: "https://images.unsplash.com/photo-1566737236500-c8ac43014a67?auto=format&fit=crop&w=1200&q=80",
-    category: "Entertainment"
+    image: "/assets/aistudio/IMG_20261215_201429_391_36fdb12f.jpg",
+    category: "Entertainment",
+    isReal: true
   }
 ];
 
 export const GALLERY_ITEMS = [
   {
     id: 1,
-    title: "Executive Hotel Room",
-    category: "Accommodation",
-    image: "https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1200&q=80",
-    caption: "Elegant interior styling with plush king-sized bedding and warm ambient lighting."
+    title: "Illuminated Front View at Night",
+    category: "Hotel Exterior",
+    image: "/assets/aistudio/IMG_20261215_201404_705_f933537c.jpg",
+    caption: "Actual hotel night view with glowing rooftop signboard, wave light columns, and secure compound.",
+    isReal: true
   },
   {
     id: 2,
+    title: "Signature Facade & Signboard",
+    category: "Hotel Exterior",
+    image: "/assets/aistudio/IMG_20261215_201429_391_36fdb12f.jpg",
+    caption: "Close-up of the illuminated 'Advent Luxury Hotel & Suites' signage and ambient light pillars.",
+    isReal: true
+  },
+  {
+    id: 3,
+    title: "Daytime Front View & Signpost",
+    category: "Hotel Exterior",
+    image: "/assets/aistudio/IMG-20261215-WA0039_22cfc710.jpg",
+    caption: "Actual building exterior and official roadside signboard at 21, Ekoro Road, Abule Egba, Lagos.",
+    isReal: true
+  },
+  {
+    id: 4,
+    title: "Executive Luxury Room",
+    category: "Accommodation",
+    image: "/assets/aistudio/IMG-20261215-WA0038_503c5fb4.jpg",
+    caption: "Actual executive hotel suite featuring plush king bedding, headboard design, and mood lighting.",
+    isReal: true
+  },
+  {
+    id: 5,
+    title: "Illuminated Perimeter & Palm Garden",
+    category: "Hotel Exterior",
+    image: "/assets/aistudio/IMG_20261215_201427_349_a07a1f52.jpg",
+    caption: "Actual night ambience showing lighted palm plants and decorative perimeter pillars.",
+    isReal: true
+  },
+  {
+    id: 6,
+    title: "Night Courtyard & Driveway",
+    category: "Hotel Exterior",
+    image: "/assets/aistudio/IMG_20261215_201429_430_2ff3834a.jpg",
+    caption: "Actual ground perspective of the hotel entrance and illuminated architectural facade at night.",
+    isReal: true
+  },
+  {
+    id: 7,
     title: "Luxury Apartment Suite",
     category: "Accommodation",
     image: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
     caption: "Spacious living area designed for comfort and extended executive stays."
   },
   {
-    id: 3,
+    id: 8,
     title: "Fine Dining Restaurant",
     category: "Dining",
     image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
     caption: "Our refined restaurant serving local delicacies and continental cuisine."
   },
   {
-    id: 4,
+    id: 9,
     title: "Private Lounge Ambiance",
     category: "Lounge",
     image: "https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=1200&q=80",
     caption: "A sophisticated enclave for relaxed conversation and premium drinks."
   },
   {
-    id: 5,
+    id: 10,
     title: "Conference & Meeting Hall",
     category: "Conference Spaces",
     image: "https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=1200&q=80",
     caption: "Fully equipped venue for professional conferences and executive gatherings."
   },
   {
-    id: 6,
+    id: 11,
     title: "Pristine Swimming Pool",
     category: "Swimming Pool",
     image: "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1200&q=80",
     caption: "Relax by the crystal-clear pool with bespoke poolside refreshment."
   },
   {
-    id: 7,
-    title: "Hotel Exterior & Entrance",
-    category: "Hotel Inspiration",
-    image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
-    caption: "Welcoming facade located at 21, Ekoro Road, Abule Egba, Lagos."
-  },
-  {
-    id: 8,
+    id: 12,
     title: "Bar & Cocktail Station",
     category: "Dining",
     image: "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80",
     caption: "Expert mixologists crafting signature cocktails and beverages."
-  },
-  {
-    id: 9,
-    title: "Night Club Experience",
-    category: "Hotel Inspiration",
-    image: "https://images.unsplash.com/photo-1566737236500-c8ac43014a67?auto=format&fit=crop&w=1200&q=80",
-    caption: "Vibrant weekend entertainment and nightlife in our exclusive club."
   }
 ];

@@ -8,7 +8,7 @@ interface GalleryPageProps {
 export default function GalleryPage({ onOpenLightbox }: GalleryPageProps) {
   const [selectedCategory, setSelectedCategory] = useState('All');
 
-  const categories = ['All', 'Accommodation', 'Dining', 'Lounge', 'Conference Spaces', 'Swimming Pool', 'Hotel Inspiration'];
+  const categories = ['All', 'Hotel Exterior', 'Accommodation', 'Dining', 'Lounge', 'Conference Spaces', 'Swimming Pool'];
 
   const filteredItems = selectedCategory === 'All' 
     ? GALLERY_ITEMS 
@@ -19,20 +19,20 @@ export default function GalleryPage({ onOpenLightbox }: GalleryPageProps) {
       
       {/* Header Banner */}
       <section className="bg-[#0B132B] text-white py-20 text-center relative overflow-hidden">
-        <div className="absolute inset-0 z-0 opacity-35">
+        <div className="absolute inset-0 z-0 opacity-40">
           <img
-            src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=2000&q=80"
-            alt="Gallery"
-            className="w-full h-full object-cover"
+            src="/assets/aistudio/IMG_20261215_201404_705_f933537c.jpg"
+            alt="Advent Luxury Hotel Night Exterior"
+            className="w-full h-full object-cover object-center"
             referrerPolicy="no-referrer"
           />
-          <div className="absolute inset-0 bg-[#0B132B]/80"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0B132B]/90 via-[#0B132B]/80 to-[#0B132B]"></div>
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <span className="text-xs uppercase tracking-widest text-[#D4AF37] font-semibold">Visual Collection</span>
           <h1 className="text-4xl sm:text-5xl font-serif font-bold">Photo Gallery</h1>
           <p className="text-slate-300 max-w-xl mx-auto text-sm sm:text-base">
-            Explore illustrative highlights of our luxury rooms, dining, pool, and facilities.
+            Explore authentic photographs of our actual hotel exterior, illuminated night facade, executive suites, and luxury amenities.
           </p>
         </div>
       </section>
@@ -72,7 +72,17 @@ export default function GalleryPage({ onOpenLightbox }: GalleryPageProps) {
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   referrerPolicy="no-referrer"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+                
+                {/* Real Photo Tag */}
+                {'isReal' in item && item.isReal && (
+                  <div className="absolute top-3 left-3 z-10">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0B132B]/85 text-[#D4AF37] border border-[#D4AF37]/40 text-[10px] font-bold uppercase tracking-wider backdrop-blur-md shadow-md">
+                      Actual Hotel Photo
+                    </span>
+                  </div>
+                )}
+
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
                   <span className="text-xs uppercase tracking-widest text-[#D4AF37] font-semibold">{item.category}</span>
                   <h3 className="text-xl font-serif font-bold text-white">{item.title}</h3>
                   <p className="text-xs text-slate-300 mt-1">{item.caption}</p>

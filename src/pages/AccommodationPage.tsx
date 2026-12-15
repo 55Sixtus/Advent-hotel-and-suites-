@@ -12,14 +12,14 @@ export default function AccommodationPage({ onOpenBooking }: AccommodationPagePr
       
       {/* Header Banner */}
       <section className="bg-[#0B132B] text-white py-20 text-center relative overflow-hidden">
-        <div className="absolute inset-0 z-0 opacity-35">
+        <div className="absolute inset-0 z-0 opacity-40">
           <img
-            src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=2000&q=80"
+            src="/assets/aistudio/IMG_20261215_201404_705_f933537c.jpg"
             alt="Accommodation"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-center"
             referrerPolicy="no-referrer"
           />
-          <div className="absolute inset-0 bg-[#0B132B]/80"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0B132B]/90 via-[#0B132B]/85 to-[#0B132B]"></div>
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <span className="text-xs uppercase tracking-widest text-[#D4AF37] font-semibold">Rooms & Suites</span>
@@ -36,14 +36,19 @@ export default function AccommodationPage({ onOpenBooking }: AccommodationPagePr
           
           {/* Option 1: Luxury Hotel Rooms */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center bg-[#FAF7F2] rounded-3xl p-8 sm:p-12 border border-[#EADBCA] shadow-sm">
-            <div className="relative rounded-2xl overflow-hidden shadow-xl h-80">
+            <div className="relative rounded-2xl overflow-hidden shadow-xl h-80 group">
               <img
-                src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1000&q=80"
-                alt="Luxury Hotel Room"
-                className="w-full h-full object-cover"
+                src="/assets/aistudio/IMG-20261215-WA0038_503c5fb4.jpg"
+                alt="Actual Luxury Hotel Room"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute top-4 left-4 bg-[#0B132B] text-white px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide">
+              <div className="absolute top-4 left-4">
+                <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#0B132B]/85 text-[#D4AF37] border border-[#D4AF37]/50 text-xs font-bold uppercase tracking-wider backdrop-blur-md shadow-md">
+                  Actual Guest Room
+                </span>
+              </div>
+              <div className="absolute top-4 right-4 bg-[#0B132B] text-white px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide">
                 Hotel Room
               </div>
             </div>
