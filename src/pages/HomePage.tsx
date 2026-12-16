@@ -1,4 +1,5 @@
 import Hero from '../components/Hero';
+import HorizontalGallery from '../components/HorizontalGallery';
 import { HOTEL_INFO, FACILITIES, GALLERY_ITEMS } from '../data/hotelData';
 import { Bed, Home, Utensils, Coffee, Users, Waves, Wifi, Music, MapPin, Phone, Calendar, ArrowRight, ExternalLink, CheckCircle2 } from 'lucide-react';
 
@@ -30,78 +31,126 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
       {/* A. ANIMATED HERO CAROUSEL */}
       <Hero onOpenBooking={() => onOpenBooking()} onOpenLightbox={onOpenLightbox} />
 
-      {/* B. WELCOME SECTION */}
-      <section className="py-24 bg-[#FAF7F2] border-t border-[#EADBCA]/60">
+      {/* B. EDITORIAL TWO-IMAGE WELCOME SECTION (Inspired by Nwoke Attire) */}
+      <section className="py-24 bg-[#FAF7F2] border-t border-[#EADBCA]/60 overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             
-            <div className="space-y-6">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">
-                Welcome to Advent Luxury Hotel & Suites
-              </span>
-              <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#0B132B] leading-tight">
+            {/* Left Column: Narrative */}
+            <div className="lg:col-span-6 space-y-6">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0B132B]/5 border border-[#D4AF37]/50 text-[#0B132B] text-[11px] font-bold tracking-[0.2em] uppercase">
+                <span>Welcome to Advent Luxury Hotel & Suites</span>
+              </div>
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold text-[#0B132B] leading-[1.12]">
                 A Refined Sanctuary of Comfort and Distinction in Lagos
               </h2>
-              <p className="text-slate-700 leading-relaxed text-base">
+              <p className="text-slate-700 leading-relaxed text-sm sm:text-base font-light">
                 Discover a welcoming hospitality destination designed to bring comfort, relaxation and convenience together. From luxury accommodation to dining, entertainment and private relaxation spaces, Advent Luxury Hotel & Suites offers a range of facilities for different occasions.
               </p>
-              <p className="text-slate-700 leading-relaxed text-base">
+              <p className="text-slate-700 leading-relaxed text-sm sm:text-base font-light">
                 Conveniently situated at 21, Ekoro Road, Abule Egba, Lagos, we provide 24-hour dedicated service, ensuring every guest enjoys a seamless and memorable stay.
               </p>
 
               <div className="grid grid-cols-2 gap-4 pt-2">
                 <div className="flex items-center gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-[#D4AF37] shrink-0" />
-                  <span className="text-sm font-medium text-slate-800">24-Hour Availability</span>
+                  <CheckCircle2 className="w-4 h-4 text-[#D4AF37] shrink-0" />
+                  <span className="text-xs sm:text-sm font-medium text-slate-800">24-Hour Availability</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-[#D4AF37] shrink-0" />
-                  <span className="text-sm font-medium text-slate-800">Free High-Speed Wi-Fi</span>
+                  <CheckCircle2 className="w-4 h-4 text-[#D4AF37] shrink-0" />
+                  <span className="text-xs sm:text-sm font-medium text-slate-800">Free High-Speed Wi-Fi</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-[#D4AF37] shrink-0" />
-                  <span className="text-sm font-medium text-slate-800">Restaurant & Bar</span>
+                  <CheckCircle2 className="w-4 h-4 text-[#D4AF37] shrink-0" />
+                  <span className="text-xs sm:text-sm font-medium text-slate-800">Restaurant & Bar</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-[#D4AF37] shrink-0" />
-                  <span className="text-sm font-medium text-slate-800">Private Lounge & Club</span>
+                  <CheckCircle2 className="w-4 h-4 text-[#D4AF37] shrink-0" />
+                  <span className="text-xs sm:text-sm font-medium text-slate-800">Private Lounge & Club</span>
                 </div>
               </div>
 
-              <div className="pt-4">
+              <div className="pt-4 flex items-center gap-6">
                 <button
                   onClick={() => { setCurrentPage('about'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#0B132B] hover:text-[#D4AF37] transition-colors"
+                  className="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-bold text-[#0B132B] hover:text-[#D4AF37] transition-colors border-b-2 border-[#D4AF37] pb-1"
                 >
                   <span>Learn more about our heritage</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
             </div>
 
-            <div className="relative">
+            {/* Right Column: Editorial Asymmetric Two-Image Composition */}
+            <div className="lg:col-span-6 relative pt-4 pb-12 sm:pb-16">
+              
+              {/* Primary Large Frame: Actual Daytime Front View */}
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white group">
                 <img
                   src="/assets/aistudio/IMG-20261215-WA0039_22cfc710.jpg"
                   alt="Advent Luxury Hotel & Suites Daytime Exterior View"
-                  className="w-full h-[460px] object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-[420px] sm:h-[480px] object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  loading="lazy"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                 />
                 <div className="absolute top-4 left-4">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#0B132B]/85 text-[#D4AF37] border border-[#D4AF37]/50 text-xs font-bold uppercase tracking-wider backdrop-blur-md shadow-md">
-                    Actual Front View
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#0B132B]/85 text-[#D4AF37] border border-[#D4AF37]/50 text-[10px] font-bold uppercase tracking-wider backdrop-blur-md shadow-md">
+                    <CheckCircle2 className="w-3 h-3 text-[#D4AF37]" />
+                    <span>Actual Front View</span>
                   </span>
                 </div>
               </div>
-              <div className="absolute -bottom-6 -left-6 bg-[#0B132B] text-white p-6 rounded-2xl shadow-xl hidden sm:block max-w-xs border border-[#D4AF37]/30">
-                <span className="block text-[#D4AF37] text-xs uppercase tracking-widest font-semibold mb-1">Prime Location</span>
-                <p className="text-xs text-slate-300">21, Ekoro Road, Abule Egba, Lagos, Nigeria.</p>
+
+              {/* Secondary Overlapping Inset Card: Actual Bedroom Suite */}
+              <div 
+                onClick={() => onOpenLightbox({
+                  id: 4,
+                  title: "Executive Luxury Room",
+                  category: "Accommodation",
+                  image: "/assets/aistudio/IMG-20261215-WA0038_503c5fb4.jpg",
+                  caption: "Actual executive suite interior styling with plush king-sized bed and ambient lighting."
+                })}
+                className="absolute -bottom-6 -right-2 sm:-right-6 w-56 sm:w-64 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-slate-900 cursor-pointer group/inset hover:scale-105 transition-transform duration-300 z-20"
+              >
+                <div className="relative h-36 sm:h-40 overflow-hidden">
+                  <img
+                    src="/assets/aistudio/IMG-20261215-WA0038_503c5fb4.jpg"
+                    alt="Actual Executive Suite Interior"
+                    className="w-full h-full object-cover group-hover/inset:scale-110 transition-transform duration-500"
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                  />
+                  <div className="absolute top-2 left-2">
+                    <span className="px-2 py-0.5 rounded-full bg-[#0B132B]/90 text-[#D4AF37] text-[9px] font-bold uppercase tracking-wider border border-[#D4AF37]/40 backdrop-blur-md">
+                      Plush Suite
+                    </span>
+                  </div>
+                </div>
+                <div className="p-3 bg-[#0B132B] text-white">
+                  <span className="text-[9px] uppercase tracking-widest text-[#D4AF37] font-semibold block">Accommodation</span>
+                  <h4 className="text-xs font-serif font-bold text-white truncate">Executive Suite Interior</h4>
+                </div>
               </div>
+
+              {/* Prime Location Floating Badge */}
+              <div className="absolute top-8 -left-4 bg-[#0B132B] text-white p-4 rounded-2xl shadow-xl hidden sm:block max-w-[200px] border border-[#D4AF37]/40 z-10 backdrop-blur-md">
+                <span className="block text-[#D4AF37] text-[10px] uppercase tracking-widest font-bold mb-0.5">Prime Location</span>
+                <p className="text-[11px] text-slate-300 leading-snug">21, Ekoro Road, Abule Egba, Lagos, Nigeria.</p>
+              </div>
+
             </div>
 
           </div>
         </div>
       </section>
+
+      {/* C. HORIZONTAL SWIPE-FRIENDLY VISUAL SHOWCASE (Part 4.D of Brief) */}
+      <HorizontalGallery
+        onOpenLightbox={onOpenLightbox}
+        onViewAllGallery={() => { setCurrentPage('gallery'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+      />
 
       {/* C. FACILITIES SHOWCASE */}
       <section id="facilities" className="py-24 bg-white">
@@ -226,6 +275,8 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
                 <img
                   src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80"
                   alt="Luxury Apartment"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                   referrerPolicy="no-referrer"
                 />
@@ -360,6 +411,8 @@ export default function HomePage({ setCurrentPage, onOpenBooking, onOpenLightbox
                 <img
                   src={item.image}
                   alt={item.title}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   referrerPolicy="no-referrer"
                 />
