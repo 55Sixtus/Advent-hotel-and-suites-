@@ -16,7 +16,10 @@ export default function AccommodationPage({ onOpenBooking }: AccommodationPagePr
           <img
             src="/assets/aistudio/IMG_20261215_201404_705_f933537c.jpg"
             alt="Accommodation"
-            className="w-full h-full object-cover object-center"
+            className="w-full h-full object-cover"
+            style={{ objectPosition: 'center 18%' }}
+            loading="lazy"
+            decoding="async"
             referrerPolicy="no-referrer"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-[#0B132B]/90 via-[#0B132B]/85 to-[#0B132B]"></div>
